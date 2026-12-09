@@ -47,6 +47,22 @@ proxies:
     type: socks5
     server: 192.168.1.111
     port: 13128
+  - name: "clash23120"
+    type: socks5
+    server: 192.168.1.111
+    port: 23120
+  - name: "clash33120"
+    type: socks5
+    server: 192.168.1.111
+    port: 33120
+  - name: "clash43120"
+    type: socks5
+    server: 192.168.1.111
+    port: 43120
+  - name: "clash13120"
+    type: socks5
+    server: 192.168.1.111
+    port: 13120
   - name: "privoxy8118"
     type: http
     server: 192.168.1.111
@@ -69,6 +85,10 @@ proxy-groups:
       - clash33128
       - clash43128
       - clash13128
+      - clash23120
+      - clash33120
+      - clash43120
+      - clash13120
 
 rules:
   - IP-CIDR,127.0.0.1/8,DIRECT,no-resolve
