@@ -67,6 +67,42 @@ proxies:
     type: http
     server: 192.168.0.111
     port: 8118
+  - name: "clash8110"
+    type: http
+    server: 192.168.0.111
+    port: 8118
+  - name: "clash18118"
+    type: socks5
+    server: 192.168.0.111
+    port: 18118
+  - name: "clash28118"
+    type: socks5
+    server: 192.168.0.111
+    port: 28118
+  - name: "clash38118"
+    type: socks5
+    server: 192.168.0.111
+    port: 38118
+  - name: "clash48118"
+    type: socks5
+    server: 192.168.0.111
+    port: 48118
+  - name: "clash18110"
+    type: socks5
+    server: 192.168.0.111
+    port: 18110
+  - name: "clash28110"
+    type: socks5
+    server: 192.168.0.111
+    port: 28110
+  - name: "clash38110"
+    type: socks5
+    server: 192.168.0.111
+    port: 38110
+  - name: "clash48110"
+    type: socks5
+    server: 192.168.0.111
+    port: 48110
 
 proxy-groups:
   - name: "Proxy"
@@ -75,20 +111,28 @@ proxy-groups:
       - privoxy8118
       - clash2222
       - clash1111
-      - clash3333
       - clash6660
+      - clash23128
+      - clash23120
       - clash5550
       - clash5555
+      - clash43128
+      - clash33128
+      - clash13128
+      - clash8110
+      - clash48118
+      - clash18118
+      - clash38118
+      - clash28118
       - clash7770
       - clash1110
-      - clash23128
-      - clash33128
-      - clash43128
-      - clash13128
-      - clash23120
-      - clash33120
       - clash43120
+      - clash33120
       - clash13120
+      - clash48110
+      - clash18110
+      - clash38110
+      - clash28110
 
 rules:
   - IP-CIDR,127.0.0.1/8,DIRECT,no-resolve
