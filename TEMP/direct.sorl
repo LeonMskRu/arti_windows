@@ -2,60 +2,30 @@
 ; Require: ZeroOmega >= 2.3.2
 ; Date: 26.07.2025
 ; Usage: https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage
+;
+; example.com	Только example.com
+; .example.com	example.com и все поддомены
+;
 
-reestr-pki.ru
 .reestr-pki.ru
 
-rtbcdn.ru
-.rtbcdn.ru
-
-televizo.live
 .televizo.live
-
-tvlife.live
 .tvlife.live
-
-cdntvmedia.com
 .cdntvmedia.com
-
-tvcdnpotok.com
 .tvcdnpotok.com
 
-ru1.pro
 .ru1.pro
-
-cdn-redge.media
 .cdn-redge.media
-
-spovt.ru
 .spovt.ru
-
-beetv.kz
 .beetv.kz
 
-ya.ru
 .ya.ru
-
-yandex.ru
 .yandex.ru
-
-clstorage.net
 .clstorage.net
-
-yandex.com
 .yandex.com
-
-yandex.net
 .yandex.net
-
-yastatic.net
 .yastatic.net
-
-naydex.net
 .naydex.net
 
-rutube.ru
 .rutube.ru
-
-rtbcdn.ru
 .rtbcdn.ru
