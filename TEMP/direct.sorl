@@ -3,8 +3,10 @@
 ; Date: 26.07.2025
 ; Usage: https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage
 ;
-; example.com	Только example.com
-; .example.com	example.com и все поддомены
+; example.com		Только example.com
+; .example.com		example.com и все поддомены
+; *.example.com		То же самое: основной домен и все поддомены
+; **.example.com	Только поддомены, без основного домена
 ;
 
 .reestr-pki.ru
